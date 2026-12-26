@@ -1,0 +1,32 @@
+{"math":10,"others":30,"quotes":60,"distinct":60,"bad":[]}
+PASS: VM execution of actual app, initial render, 10+ other topics, 60 unique quotes, valid option counts, wrong diagnostic→easy, correct→harder, hints do not count, 7 distinct prompts, 4/5 unlock, review dates, no repeated quote, local cap, persistence.
+Unique question counts: [
+  { title: 'Algebra', n: 48, unique: 48, visual: 0 },
+  { title: 'Oddiy kasrlar', n: 48, unique: 48, visual: 0 },
+  { title: 'Nisbat', n: 48, unique: 48, visual: 0 },
+  { title: 'Foiz', n: 48, unique: 48, visual: 0 },
+  { title: 'Burchaklar', n: 48, unique: 48, visual: 12 },
+  { title: 'Aylana va doira', n: 96, unique: 96, visual: 48 },
+  { title: 'Tezlik', n: 60, unique: 60, visual: 0 },
+  { title: 'Hajm', n: 47, unique: 47, visual: 0 },
+  { title: 'Doiraviy diagrammalar', n: 52, unique: 52, visual: 24 },
+  {
+    title: 'Fazoviy shakllar va yoyilmalar',
+    n: 28,
+    unique: 28,
+    visual: 4
+  }
+]
+PASS mixed review flow without false mastery
+PASS stage 3: bricks, item shopping/funds/placement/collision/moving/removing, career selection and contextual task, world rendered tabs, weekly no-loss/no-repeat awards, dragon flow
+PASS bridge mini-game uses open topics and keeps brick rewards without falsely mastering chapters
+Curriculum totals: {
+  subjects: 14,
+  topics: 40,
+  questions: 883,
+  newTopics: 20,
+  newQuestions: 240,
+  bad: 0
+}
+PASS all new curriculum topics diagnostic, adaptation, retrieval, mastery and unlock
+PASS legacy progress migration model preserves stars/mastered and carries bricks; real file-origin migration not verified
