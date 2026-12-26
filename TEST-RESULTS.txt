@@ -1,0 +1,20 @@
+{"math":10,"others":10,"quotes":60,"distinct":60,"bad":[]}
+PASS: VM execution of actual app, initial render, 10+10 topics, 60 unique quotes, valid option counts, wrong diagnostic→easy, correct→harder, hints do not count, 7 distinct prompts, 4/5 unlock, review dates, no repeated quote, local cap, persistence.
+Unique question counts: [
+  { title: 'Algebra', n: 48, unique: 48, visual: 0 },
+  { title: 'Oddiy kasrlar', n: 48, unique: 48, visual: 0 },
+  { title: 'Nisbat', n: 48, unique: 48, visual: 0 },
+  { title: 'Foiz', n: 48, unique: 48, visual: 0 },
+  { title: 'Burchaklar', n: 48, unique: 48, visual: 12 },
+  { title: 'Aylana va doira', n: 96, unique: 96, visual: 48 },
+  { title: 'Tezlik', n: 60, unique: 60, visual: 0 },
+  { title: 'Hajm', n: 47, unique: 47, visual: 0 },
+  { title: 'Doiraviy diagrammalar', n: 52, unique: 52, visual: 24 },
+  {
+    title: 'Fazoviy shakllar va yoyilmalar',
+    n: 28,
+    unique: 28,
+    visual: 4
+  }
+]
+PASS mixed review flow without false mastery
